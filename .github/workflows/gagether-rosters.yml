@@ -2,8 +2,6 @@ name: GAGETHER character roster collection
 on:
   schedule:
     - cron: '31 0,6,12,18 * * *'
-    # Recovery verification on December 7 UTC. Remove after its scheduled run.
-    - cron: '55 15 7 12 *'
   workflow_dispatch:
   push:
     branches: [main]
