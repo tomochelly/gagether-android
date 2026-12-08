@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "versionCode": 13,
+  "version": "1.0.7",
+  "versionCode": 14,
   "publish": true,
-  "reason": "Owner-approved widget date display update; preserve My games, reminders, Firebase settings and the existing signing certificate"
+  "reason": "Owner-approved release (2026-12-08): the app knows the three upcoming games (21 games); preserve My games, reminders, Firebase settings and the existing signing certificate"
 }

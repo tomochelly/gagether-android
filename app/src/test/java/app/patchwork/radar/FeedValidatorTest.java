@@ -24,7 +24,7 @@ public class FeedValidatorTest {
   assertEquals(2,ReminderPolicy.deadlines(f,p,now).size());
   assertTrue(ReminderPolicy.plan(f,p,now,ZoneId.of("Asia/Tokyo")).stream().allMatch(r->r.entryId.equals("arknights-cn")||r.entryId.equals("gfl2-kr")));
  }
- @Test public void allEighteenGamesHaveNativeCoverage(){assertEquals(18,ReminderPolicy.GAME_IDS.size());}
+ @Test public void allRegisteredGamesHaveNativeCoverage(){assertEquals(21,ReminderPolicy.GAME_IDS.size());assertEquals(PushPolicy.GAME_IDS,ReminderPolicy.GAME_IDS);}
  @Test public void addedGamesUseCanonicalGlobalWithoutChangingStoredChoices()throws Exception{
   long now=Instant.parse("2026-10-17T03:00:00Z").toEpochMilli();
   for(String game:Arrays.asList("limbus","dna","holodreams")){
